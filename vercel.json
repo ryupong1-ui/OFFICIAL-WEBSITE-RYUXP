@@ -34,6 +34,10 @@
     {
       "source": "/en/contact",
       "destination": "/en/contact.html"
+    },
+    {
+      "source": "/pv/ryuxp/teerawat",
+      "destination": "1A54F1F7-E3EB-4937-A30D-19BFB1075C15.png"
     }
   ]
 }
