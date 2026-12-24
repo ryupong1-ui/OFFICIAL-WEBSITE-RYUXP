@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="คู่มือดาวน์โหลดและติดตั้ง Microsoft Office 2021 จาก Ryu XP Help Center">
+  <title>Microsoft Office 2021 | Ryu XP Help Center</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="/" class="logo">RYU XP <span>HELP</span></a>
+    <nav class="nav-links">
+      <a href="/">Home</a>
+      <a href="/guides">Guides</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="page-header">
+    <span class="badge">INSTALLATION GUIDE</span>
+    <h1>Microsoft Office 2021</h1>
+    <p class="muted">คู่มือดาวน์โหลดและติดตั้ง Microsoft Office 2021</p>
+  </section>
+
+  <!-- DOWNLOAD SECTION -->
+  <section class="section">
+    <h2 class="section-title">ดาวน์โหลดไฟล์</h2>
+    <p class="muted">ดาวน์โหลดไฟล์ที่จำเป็นสำหรับการติดตั้ง</p>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>office.zip ver.32bit</h3>
+        <p></p>
+        <a class="btn"
+           href="/32bit/office.zip"
+           target="_blank" rel="noopener" download>
+          ดาวน์โหลดไฟล์ ↗
+        </a>
+      </div>
+
+      <div class="card">
+        <h3>office.zip ver.64bit</h3>
+        <p></p>
+        <a class="btn"
+           href="/64bit/office.zip"
+           target="_blank" rel="noopener" download>
+          ดาวน์โหลดไฟล์ ↗
+        </a>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- INSTALLATION GUIDE -->
+  <article class="guide-content">
+
+    <h2>สิ่งที่ต้องเตรียม</h2>
+    <ul>
+      <li>คอมพิวเตอร์ Windows</li>
+      <li>Office Deployment Tool</li>
+      <li>ไฟล์ Configuration.xml สำหรับ Office 2021</li>
+      <li>สิทธิ์ Administrator</li>
+      <li>อินเทอร์เน็ตสำหรับดาวน์โหลดไฟล์ติดตั้ง</li>
+    </ul>
+
+    <h2>ขั้นตอนที่ 1: Copy Folder Office</h2>
+    <p>นำโฟลเดอร์ Office ที่เตรียมไว้ไปวางในไดรฟ์ C:</p>
+    <pre><code>C:\office</code></pre>
+
+    <h2>ขั้นตอนที่ 2: เปิด CMD</h2>
+    <ol>
+      <li>กดปุ่ม Start บน Windows</li>
+      <li>ค้นหาคำว่า CMD</li>
+      <li>คลิกขวาที่ Command Prompt</li>
+      <li>เลือก Run as administrator</li>
+    </ol>
+
+    <h2>ขั้นตอนที่ 3: เข้าโฟลเดอร์ Office</h2>
+    <p>พิมพ์คำสั่งต่อไปนี้ในหน้าต่าง CMD</p>
+    <pre><code>cd C:\office</code></pre>
+
+    <h2>ขั้นตอนที่ 4: เริ่มติดตั้ง Office</h2>
+    <p>พิมพ์คำสั่งต่อไปนี้เพื่อเริ่มการติดตั้ง</p>
+    <pre><code>setup /configure Configuration.xml</code></pre>
+
+    <div class="notice">
+      <strong>หมายเหตุ</strong>
+      <p>ระบบจะอ่านการตั้งค่าจากไฟล์ Configuration.xml และเริ่มติดตั้ง Office โปรดรอจนกว่าการติดตั้งจะเสร็จสมบูรณ์</p>
+    </div>
+
+    <h2>ขั้นตอนที่ 5: ตรวจสอบการติดตั้ง</h2>
+    <ol>
+      <li>เปิด Microsoft Word หรือ Excel</li>
+      <li>ตรวจสอบว่าโปรแกรมเปิดใช้งานได้</li>
+      <li>ลงชื่อเข้าใช้หรือเปิดใช้งานด้วย License ที่ถูกต้อง</li>
+    </ol>
+
+    <div class="notice">
+      การติดตั้งโปรแกรมไม่ได้หมายความว่าได้รับสิทธิ์ใช้งานแล้ว โปรดใช้ License ที่ถูกต้องตามเงื่อนไขของ Microsoft
+    </div>
+
+    <a href="/guides" class="btn">← กลับไปหน้าคู่มือ</a>
+
+  </article>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    © 2026 Ryu XP Help Center. All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>
