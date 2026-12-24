@@ -38,6 +38,18 @@
     {
       "source": "/pv/ryuxp/teerawat",
       "destination": "1A54F1F7-E3EB-4937-A30D-19BFB1075C15.png"
-    }
+    },
+    {
+      "source": "/helps",
+      "destination": "/helps-main/index.html"
+    },
+    {
+      "source": "/helps/guides",
+      "destination": "/helps-main/guides.html"
+    },
+    {
+      "source": "/helps/guides",
+      "destination": "/helps-main/office-2021.html"
+    },
   ]
 }
