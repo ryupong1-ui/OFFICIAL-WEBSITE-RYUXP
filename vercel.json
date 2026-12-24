@@ -41,7 +41,7 @@
     },
     {
       "source": "/helps",
-      "destination": "/helps-main/index.html"
+      "destination": "/helps-main/home.html"
     },
     {
       "source": "/helps/guides",
